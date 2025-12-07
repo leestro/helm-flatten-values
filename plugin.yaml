@@ -1,0 +1,9 @@
+name: "flatten-values"
+version: "0.1.0"
+usage: "Flatten nested YAML values into dot-notation"
+description: |-
+  Flatten a Helm values file from nested YAML structure into flat dot-notation key-value pairs.
+
+  Example:
+    helm flatten-values -f values.yaml
+command: "$HELM_PLUGIN_DIR/flatten-values.sh"
